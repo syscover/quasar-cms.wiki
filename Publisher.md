@@ -13,6 +13,7 @@ Podemos mandar como segundo argumento un array con los posibles indices y valore
 * **sort:** asc o desc, fijar el tipo de orden de los artículos del campo sort.
 * **publish:** asc o desc, fijar el tipo de orden de los artículos del campo publish.
 * **langUuid:** uuid del idioma que se desea obtener los artículos.
+* **categories:** array con los slug de las categorías por las que queremos filtrar los artículos obtenidos.
 
 ```
 $articles = \Quasar\Cms\Support\Publisher::articles('section-01', [
